@@ -1,0 +1,282 @@
+
+/* /* GALLERY HEADER */
+
+.gallery-header {
+    background: #ffffff;
+    text-align: center;
+    padding: 65px 0 35px;
+}
+
+.gallery-header h1 {
+    color: #1e293b;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.gallery-header p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* MAIN GALLERY */
+
+.gallery-main {
+    background: #ffffff;
+    padding: 25px 0 75px;
+}
+
+.gallery-top {
+    margin-bottom: 25px;
+}
+
+.gallery-top h2 {
+    font-size: 25px;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.gallery-top p {
+    font-size: 13px;
+    color: #64748b;
+} */
+
+/* MASONRY PHOTO LAYOUT */
+
+.photo-masonry {
+    columns: 4;
+    column-gap: 15px;
+}
+
+.photo-item {
+    display: block;
+    position: relative;
+    width: 100%;
+    margin-bottom: 15px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f1f5f9;
+    break-inside: avoid;
+}
+
+.photo-item img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.45s ease;
+}
+
+/* Different image heights */
+
+.photo-item.tall img {
+    height: 340px;
+}
+
+.photo-item.wide img {
+    height: 190px;
+}
+
+/* PHOTO HOVER EFFECT */
+
+.photo-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 18px;
+    background: linear-gradient(
+        to top,
+        rgba(15, 23, 42, 0.75),
+        transparent 65%
+    );
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.photo-overlay span {
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.photo-overlay h3 {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.photo-item:hover img {
+    transform: scale(1.06);
+}
+
+.photo-item:hover .photo-overlay {
+    opacity: 1;
+}
+
+/* BOTTOM CTA */
+
+.gallery-cta {
+    background: #f8fafc;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.gallery-cta h2 {
+    color: #1e293b;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.gallery-cta p {
+    color: #64748b;
+    margin-bottom: 25px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .photo-masonry {
+        columns: 3;
+    }
+}
+
+@media (max-width: 700px) {
+    .photo-masonry {
+        columns: 2;
+        column-gap: 10px;
+    }
+
+    .photo-item {
+        margin-bottom: 10px;
+    }
+
+    .photo-item img {
+        height: 190px;
+    }
+
+    .photo-item.tall img {
+        height: 270px;
+    }
+
+    .photo-item.wide img {
+        height: 160px;
+    }
+
+    .gallery-header h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 420px) {
+    .photo-item img {
+        height: 160px;
+    }
+
+    .photo-item.tall img {
+        height: 220px;
+    }
+}
+
+
+/* =====================================
+   MASONRY GALLERY - ALL DEVICES
+===================================== */
+
+.photo-masonry {
+    display: block;
+    column-count: 3;
+    column-gap: 15px;
+    width: 100%;
+}
+
+.photo-item {
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    margin: 0 0 15px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f1f5f9;
+    break-inside: avoid;
+    vertical-align: top;
+}
+
+.photo-item img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.45s ease;
+}
+
+/* Different photo heights */
+
+.photo-item.tall img {
+    height: 340px;
+}
+
+.photo-item.wide img {
+    height: 190px;
+}
+
+/* Hover */
+
+.photo-item:hover img {
+    transform: scale(1.06);
+}
+
+.photo-item:hover .photo-overlay {
+    opacity: 1;
+}
+
+/* Tablet - keep collage */
+
+@media (max-width: 900px) {
+    .photo-masonry {
+        column-count: 3;
+        column-gap: 12px;
+    }
+
+    .photo-item img {
+        height: 210px;
+    }
+
+    .photo-item.tall img {
+        height: 290px;
+    }
+
+    .photo-item.wide img {
+        height: 175px;
+    }
+}
+
+/* Mobile - keep collage */
+
+@media (max-width: 600px) {
+    .photo-masonry {
+        column-count: 2;
+        column-gap: 10px;
+    }
+
+    .photo-item {
+        margin-bottom: 10px;
+    }
+
+    .photo-item img {
+        height: 190px;
+    }
+
+    .photo-item.tall img {
+        height: 250px;
+    }
+
+    .photo-item.wide img {
+        height: 155px;
+    }
+}

@@ -1,0 +1,333 @@
+@media (max-width: 900px) {
+
+    /* HERO SECTIONS */ 
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .page-hero {
+        padding: 55px 0;
+    }
+
+    .about-hero,
+    .events-hero {
+        min-height: 380px;
+    }
+
+
+    /* SECTION SPACING */
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+
+    /* CARD GRIDS */
+
+    .causes-grid,
+    .events-grid,
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* ABOUT PAGE */
+
+    .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+
+    /* CONTACT PAGE */
+
+    .contact-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+
+    /* INITIATIVE PAGE */
+
+    .initiative-content {
+        grid-template-columns: 1fr 300px;
+        gap: 25px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE (MAX 600px)
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    /* GENERAL */
+
+    /* .container {
+        width: 90%;
+    }
+
+    body {
+        overflow-x: hidden;
+    } */
+
+
+    /* HERO */
+
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+        line-height: 1.2;
+    }
+
+    .hero p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-visual,
+    .hero-visual .media-placeholder {
+        min-height: 260px;
+    }
+
+    .about-hero,
+    .events-hero {
+        min-height: 350px;
+        background-position: center;
+    }
+
+    .about-hero h1,
+    .events-hero h1 {
+        font-size: 32px;
+    }
+
+    .events-hero p {
+        font-size: 14px;
+    }
+
+    .page-hero {
+        padding: 45px 0;
+    }
+
+
+    /* SECTIONS */
+
+    .section {
+        padding: 40px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+
+    /* CARD GRIDS */
+
+    .causes-grid,
+    .events-grid,
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .cause-card img,
+    .event-card img {
+        width: 100%;
+    }
+
+
+    /* GALLERY */
+
+    .gallery-header {
+        padding: 45px 0 25px;
+    }
+
+    .gallery-header h1 {
+        font-size: 30px;
+    }
+
+    .gallery-header p {
+        font-size: 13px;
+    }
+
+    .gallery-main {
+        padding: 20px 0 50px;
+    }
+
+
+    .photo-item {
+        margin-bottom: 10px;
+        border-radius: 10px;
+    }
+
+    .photo-item img {
+        height: 190px;
+        border-radius: 10px;
+    }
+
+    .photo-item.tall img {
+        height: 270px;
+    }
+
+    .photo-item.wide img {
+        height: 160px;
+    }
+
+    .photo-overlay {
+        padding: 10px;
+    }
+
+    .photo-overlay span {
+        font-size: 9px;
+    }
+
+    .photo-overlay h3 {
+        font-size: 12px;
+    }
+
+    .gallery-cta {
+        padding: 45px 15px;
+    }
+
+    .gallery-cta h2 {
+        font-size: 25px;
+    }
+
+
+    /* ABOUT PAGE */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+
+    /* CONTACT PAGE */
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-form-card {
+        padding: 22px;
+    }
+
+
+    /* INITIATIVE PAGE */
+
+    .initiative-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .initiative-video {
+        width: 100%;
+        max-width: 330px;
+        margin: auto;
+    }
+
+
+    /* BUTTONS */
+
+    .btn {
+        padding: 11px 17px;
+        font-size: 13px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        font-size: 12px;
+    }
+
+
+    /* MEDIA PLACEHOLDERS */
+
+    .media-placeholder {
+        min-height: 180px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE (MAX 420px)
+   ========================================= */
+
+@media (max-width: 420px) {
+
+    .container {
+        width: 92%;
+    }
+
+    /* HERO */
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .about-hero h1,
+    .events-hero h1 {
+        font-size: 28px;
+    }
+
+
+    /* GALLERY */
+    .photo-item {
+        margin-bottom: 8px;
+    }
+
+    .photo-item img {
+        height: 160px;
+    }
+
+    .photo-item.tall img {
+        height: 220px;
+    }
+
+    .photo-item.wide img {
+        height: 140px;
+    }
+
+    .photo-overlay h3 {
+        font-size: 10px;
+    }
+
+    .photo-overlay span {
+        font-size: 8px;
+    }
+
+}
